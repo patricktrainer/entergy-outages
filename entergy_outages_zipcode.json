@@ -4,59 +4,109 @@
         "state": "L",
         "customersServed": 8733,
         "customersAffected": 60,
-        "lastUpdatedTime": "2026-12-03T10:27:27",
+        "lastUpdatedTime": "2026-12-03T10:41:27",
         "latitude": 29.91185,
         "longitude": -90.05359,
-        "_loaded_at": "2026-12-03T10:28:27.460451"
-    },
-    {
-        "zip": "70301",
-        "state": "L",
-        "customersServed": 23553,
-        "customersAffected": 62,
-        "lastUpdatedTime": "2026-12-03T10:27:27",
-        "latitude": 29.79502,
-        "longitude": -90.81192,
-        "_loaded_at": "2026-12-03T10:28:27.460453"
+        "_loaded_at": "2026-12-03T10:41:52.843666"
     },
     {
         "zip": "70454",
         "state": "L",
         "customersServed": 18370,
         "customersAffected": 33,
-        "lastUpdatedTime": "2026-12-03T10:27:27",
+        "lastUpdatedTime": "2026-12-03T10:41:27",
         "latitude": 30.44136,
         "longitude": -90.42073,
-        "_loaded_at": "2026-12-03T10:28:27.460455"
+        "_loaded_at": "2026-12-03T10:41:52.843671"
+    },
+    {
+        "zip": "70529",
+        "state": "L",
+        "customersServed": 1677,
+        "customersAffected": 780,
+        "lastUpdatedTime": "2026-12-03T10:41:27",
+        "latitude": 30.20352,
+        "longitude": -92.15675,
+        "_loaded_at": "2026-12-03T10:41:52.843673"
+    },
+    {
+        "zip": "70605",
+        "state": "L",
+        "customersServed": 20158,
+        "customersAffected": 1,
+        "lastUpdatedTime": "2026-12-03T10:41:27",
+        "latitude": 30.16871,
+        "longitude": -93.24532,
+        "_loaded_at": "2026-12-03T10:41:52.843676"
+    },
+    {
+        "zip": "70722",
+        "state": "L",
+        "customersServed": 1435,
+        "customersAffected": 1071,
+        "lastUpdatedTime": "2026-12-03T10:41:27",
+        "latitude": 30.85169,
+        "longitude": -90.93712,
+        "_loaded_at": "2026-12-03T10:41:52.843678"
+    },
+    {
+        "zip": "70730",
+        "state": "L",
+        "customersServed": 345,
+        "customersAffected": 6,
+        "lastUpdatedTime": "2026-12-03T10:41:27",
+        "latitude": 30.82074,
+        "longitude": -91.11318,
+        "_loaded_at": "2026-12-03T10:41:52.843681"
+    },
+    {
+        "zip": "70777",
+        "state": "L",
+        "customersServed": 536,
+        "customersAffected": 20,
+        "lastUpdatedTime": "2026-12-03T10:41:27",
+        "latitude": 30.72215,
+        "longitude": -91.0866,
+        "_loaded_at": "2026-12-03T10:41:52.843683"
+    },
+    {
+        "zip": "70789",
+        "state": "L",
+        "customersServed": 261,
+        "customersAffected": 11,
+        "lastUpdatedTime": "2026-12-03T10:41:27",
+        "latitude": 30.92639,
+        "longitude": -91.0866,
+        "_loaded_at": "2026-12-03T10:41:52.843685"
     },
     {
         "zip": "70805",
         "state": "L",
         "customersServed": 10572,
         "customersAffected": 6,
-        "lastUpdatedTime": "2026-12-03T10:27:27",
+        "lastUpdatedTime": "2026-12-03T10:41:27",
         "latitude": 30.49101,
         "longitude": -91.14945,
-        "_loaded_at": "2026-12-03T10:28:27.460457"
+        "_loaded_at": "2026-12-03T10:41:52.843688"
     },
     {
         "zip": "71269",
         "state": "L",
         "customersServed": 4776,
         "customersAffected": 6,
-        "lastUpdatedTime": "2026-12-03T10:27:27",
+        "lastUpdatedTime": "2026-12-03T10:41:27",
         "latitude": 32.46216,
         "longitude": -91.75521,
-        "_loaded_at": "2026-12-03T10:28:27.460459"
+        "_loaded_at": "2026-12-03T10:41:52.843690"
     },
     {
         "zip": "OTHER",
         "state": "L",
-        "customersServed": 1,
-        "customersAffected": 1,
-        "lastUpdatedTime": "2026-12-03T10:27:27",
+        "customersServed": 3,
+        "customersAffected": 3,
+        "lastUpdatedTime": "2026-12-03T10:41:27",
         "latitude": null,
         "longitude": null,
-        "_loaded_at": "2026-12-03T10:28:27.460461"
+        "_loaded_at": "2026-12-03T10:41:52.843692"
     }
 ]
