@@ -1,62 +1,62 @@
 [
     {
+        "zip": "70114",
+        "state": "L",
+        "customersServed": 10657,
+        "customersAffected": 1,
+        "lastUpdatedTime": "2026-12-20T00:43:27",
+        "latitude": 29.93201,
+        "longitude": -90.02746,
+        "_loaded_at": "2026-12-20T00:43:48.457700"
+    },
+    {
         "zip": "70301",
         "state": "L",
         "customersServed": 23520,
         "customersAffected": 1,
-        "lastUpdatedTime": "2026-12-20T00:21:27",
+        "lastUpdatedTime": "2026-12-20T00:43:27",
         "latitude": 29.79502,
         "longitude": -90.81192,
-        "_loaded_at": "2026-12-20T00:23:18.057299"
+        "_loaded_at": "2026-12-20T00:43:48.457704"
     },
     {
         "zip": "70774",
         "state": "L",
         "customersServed": 1005,
         "customersAffected": 2,
-        "lastUpdatedTime": "2026-12-20T00:21:27",
+        "lastUpdatedTime": "2026-12-20T00:43:27",
         "latitude": 30.23919,
         "longitude": -90.83908,
-        "_loaded_at": "2026-12-20T00:23:18.057302"
+        "_loaded_at": "2026-12-20T00:43:48.457706"
+    },
+    {
+        "zip": "70791",
+        "state": "L",
+        "customersServed": 6708,
+        "customersAffected": 1,
+        "lastUpdatedTime": "2026-12-20T00:43:27",
+        "latitude": 30.65331,
+        "longitude": -91.14963,
+        "_loaded_at": "2026-12-20T00:43:48.457707"
     },
     {
         "zip": "70802",
         "state": "L",
         "customersServed": 12107,
         "customersAffected": 1,
-        "lastUpdatedTime": "2026-12-20T00:21:27",
+        "lastUpdatedTime": "2026-12-20T00:43:27",
         "latitude": 30.44612,
         "longitude": -91.1716,
-        "_loaded_at": "2026-12-20T00:23:18.057304"
-    },
-    {
-        "zip": "70810",
-        "state": "L",
-        "customersServed": 22404,
-        "customersAffected": 1,
-        "lastUpdatedTime": "2026-12-20T00:21:27",
-        "latitude": 30.36238,
-        "longitude": -91.08926,
-        "_loaded_at": "2026-12-20T00:23:18.057306"
-    },
-    {
-        "zip": "71268",
-        "state": "L",
-        "customersServed": 1611,
-        "customersAffected": 2,
-        "lastUpdatedTime": "2026-12-20T00:21:27",
-        "latitude": 32.34729,
-        "longitude": -92.72093,
-        "_loaded_at": "2026-12-20T00:23:18.057308"
+        "_loaded_at": "2026-12-20T00:43:48.457709"
     },
     {
         "zip": "OTHER",
         "state": "L",
         "customersServed": 1,
         "customersAffected": 1,
-        "lastUpdatedTime": "2026-12-20T00:21:27",
+        "lastUpdatedTime": "2026-12-20T00:43:27",
         "latitude": null,
         "longitude": null,
-        "_loaded_at": "2026-12-20T00:23:18.057309"
+        "_loaded_at": "2026-12-20T00:43:48.457711"
     }
 ]
