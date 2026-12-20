@@ -1,42 +1,52 @@
 [
     {
-        "zip": "70301",
+        "zip": "70117",
         "state": "L",
-        "customersServed": 23520,
+        "customersServed": 16799,
+        "customersAffected": 2,
+        "lastUpdatedTime": "2026-12-20T01:47:27",
+        "latitude": 29.97209,
+        "longitude": -90.03008,
+        "_loaded_at": "2026-12-20T01:48:42.732606"
+    },
+    {
+        "zip": "70764",
+        "state": "L",
+        "customersServed": 2827,
         "customersAffected": 1,
-        "lastUpdatedTime": "2026-12-20T01:35:27",
-        "latitude": 29.79502,
-        "longitude": -90.81192,
-        "_loaded_at": "2026-12-20T01:36:42.168437"
+        "lastUpdatedTime": "2026-12-20T01:47:27",
+        "latitude": 30.26515,
+        "longitude": -91.2604,
+        "_loaded_at": "2026-12-20T01:48:42.732611"
     },
     {
         "zip": "70774",
         "state": "L",
         "customersServed": 1005,
         "customersAffected": 2,
-        "lastUpdatedTime": "2026-12-20T01:35:27",
+        "lastUpdatedTime": "2026-12-20T01:47:27",
         "latitude": 30.23919,
         "longitude": -90.83908,
-        "_loaded_at": "2026-12-20T01:36:42.168442"
+        "_loaded_at": "2026-12-20T01:48:42.732615"
     },
     {
         "zip": "70802",
         "state": "L",
         "customersServed": 12107,
         "customersAffected": 1,
-        "lastUpdatedTime": "2026-12-20T01:35:27",
+        "lastUpdatedTime": "2026-12-20T01:47:27",
         "latitude": 30.44612,
         "longitude": -91.1716,
-        "_loaded_at": "2026-12-20T01:36:42.168444"
+        "_loaded_at": "2026-12-20T01:48:42.732619"
     },
     {
         "zip": "OTHER",
         "state": "L",
-        "customersServed": 1,
-        "customersAffected": 1,
-        "lastUpdatedTime": "2026-12-20T01:35:27",
+        "customersServed": 9,
+        "customersAffected": 9,
+        "lastUpdatedTime": "2026-12-20T01:47:27",
         "latitude": null,
         "longitude": null,
-        "_loaded_at": "2026-12-20T01:36:42.168447"
+        "_loaded_at": "2026-12-20T01:48:42.732623"
     }
 ]
