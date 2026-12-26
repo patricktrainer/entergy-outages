@@ -4,49 +4,59 @@
         "state": "L",
         "customersServed": 558,
         "customersAffected": 16,
-        "lastUpdatedTime": "2026-12-26T12:47:27",
+        "lastUpdatedTime": "2026-12-26T13:05:27",
         "latitude": 29.28286,
         "longitude": -89.36234,
-        "_loaded_at": "2026-12-26T12:48:44.732789"
+        "_loaded_at": "2026-12-26T13:07:19.300880"
+    },
+    {
+        "zip": "70615",
+        "state": "L",
+        "customersServed": 6625,
+        "customersAffected": 3,
+        "lastUpdatedTime": "2026-12-26T13:05:27",
+        "latitude": 30.24389,
+        "longitude": -93.15242,
+        "_loaded_at": "2026-12-26T13:07:19.300884"
     },
     {
         "zip": "70810",
         "state": "L",
         "customersServed": 22391,
         "customersAffected": 1,
-        "lastUpdatedTime": "2026-12-26T12:47:27",
+        "lastUpdatedTime": "2026-12-26T13:05:27",
         "latitude": 30.36238,
         "longitude": -91.08926,
-        "_loaded_at": "2026-12-26T12:48:44.732794"
+        "_loaded_at": "2026-12-26T13:07:19.300887"
     },
     {
         "zip": "70814",
         "state": "L",
         "customersServed": 4996,
         "customersAffected": 1,
-        "lastUpdatedTime": "2026-12-26T12:47:27",
+        "lastUpdatedTime": "2026-12-26T13:05:27",
         "latitude": 30.4824,
         "longitude": -91.07228,
-        "_loaded_at": "2026-12-26T12:48:44.732796"
+        "_loaded_at": "2026-12-26T13:07:19.300889"
     },
     {
         "zip": "71418",
         "state": "L",
         "customersServed": 4296,
         "customersAffected": 1,
-        "lastUpdatedTime": "2026-12-26T12:47:27",
+        "lastUpdatedTime": "2026-12-26T13:05:27",
         "latitude": 32.1351,
         "longitude": -92.07445,
-        "_loaded_at": "2026-12-26T12:48:44.732798"
+        "_loaded_at": "2026-12-26T13:07:19.300891"
     },
     {
         "zip": "OTHER",
         "state": "L",
-        "customersServed": 4,
-        "customersAffected": 4,
-        "lastUpdatedTime": "2026-12-26T12:47:27",
+        "customersServed": 11,
+        "customersAffected": 11,
+        "lastUpdatedTime": "2026-12-26T13:05:27",
         "latitude": null,
         "longitude": null,
-        "_loaded_at": "2026-12-26T12:48:44.732801"
+        "_loaded_at": "2026-12-26T13:07:19.300894"
     }
 ]
