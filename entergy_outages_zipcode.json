@@ -1,82 +1,52 @@
 [
     {
-        "zip": "70123",
+        "zip": "70056",
         "state": "L",
-        "customersServed": 16557,
-        "customersAffected": 2,
-        "lastUpdatedTime": "2027-01-01T23:47:27",
-        "latitude": 29.9591,
-        "longitude": -90.20393,
-        "_loaded_at": "2027-01-01T23:48:37.574443"
+        "customersServed": 17855,
+        "customersAffected": 1,
+        "lastUpdatedTime": "2027-01-02T00:21:27",
+        "latitude": 29.90141,
+        "longitude": -90.03282,
+        "_loaded_at": "2027-01-02T00:21:38.921108"
     },
     {
         "zip": "70131",
         "state": "L",
         "customersServed": 11486,
         "customersAffected": 1,
-        "lastUpdatedTime": "2027-01-01T23:47:27",
+        "lastUpdatedTime": "2027-01-02T00:21:27",
         "latitude": 29.91693,
         "longitude": -89.98767,
-        "_loaded_at": "2027-01-01T23:48:37.574448"
-    },
-    {
-        "zip": "70301",
-        "state": "L",
-        "customersServed": 23528,
-        "customersAffected": 1,
-        "lastUpdatedTime": "2027-01-01T23:47:27",
-        "latitude": 29.79502,
-        "longitude": -90.81192,
-        "_loaded_at": "2027-01-01T23:48:37.574450"
-    },
-    {
-        "zip": "70374",
-        "state": "L",
-        "customersServed": 3205,
-        "customersAffected": 24,
-        "lastUpdatedTime": "2027-01-01T23:47:27",
-        "latitude": 29.6345,
-        "longitude": -90.52285,
-        "_loaded_at": "2027-01-01T23:48:37.574451"
+        "_loaded_at": "2027-01-02T00:21:38.921111"
     },
     {
         "zip": "70810",
         "state": "L",
         "customersServed": 22391,
         "customersAffected": 1,
-        "lastUpdatedTime": "2027-01-01T23:47:27",
+        "lastUpdatedTime": "2027-01-02T00:21:27",
         "latitude": 30.36238,
         "longitude": -91.08926,
-        "_loaded_at": "2027-01-01T23:48:37.574454"
+        "_loaded_at": "2027-01-02T00:21:38.921112"
     },
     {
         "zip": "70820",
         "state": "L",
         "customersServed": 12370,
-        "customersAffected": 1,
-        "lastUpdatedTime": "2027-01-01T23:47:27",
+        "customersAffected": 25,
+        "lastUpdatedTime": "2027-01-02T00:21:27",
         "latitude": 30.37751,
         "longitude": -91.16381,
-        "_loaded_at": "2027-01-01T23:48:37.574455"
-    },
-    {
-        "zip": "71336",
-        "state": "L",
-        "customersServed": 1170,
-        "customersAffected": 1,
-        "lastUpdatedTime": "2027-01-01T23:47:27",
-        "latitude": 32.04547,
-        "longitude": -91.65639,
-        "_loaded_at": "2027-01-01T23:48:37.574457"
+        "_loaded_at": "2027-01-02T00:21:38.921114"
     },
     {
         "zip": "OTHER",
         "state": "L",
         "customersServed": 1,
         "customersAffected": 1,
-        "lastUpdatedTime": "2027-01-01T23:47:27",
+        "lastUpdatedTime": "2027-01-02T00:21:27",
         "latitude": null,
         "longitude": null,
-        "_loaded_at": "2027-01-01T23:48:37.574459"
+        "_loaded_at": "2027-01-02T00:21:38.921116"
     }
 ]
